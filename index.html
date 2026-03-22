@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ML Roadmap 2025–26 — Beginner to Industry Ready</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,700;1,400;1,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <div class="brand-mark"><span class="brand-mark-dot"></span></div>
+        <span class="brand-name">ML Roadmap</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-yr">2025–26</span>
+      </div>
+      <div class="nav-links">
+        <a class="nav-link" onclick="scrollTo('toc')">Contents</a>
+        <a class="nav-link" onclick="scrollTo('roadmap3d')">3D View</a>
+        <a class="nav-link" onclick="scrollTo('chapters')">Chapters</a>
+      </div>
+      <div class="nav-right">
+        <div class="prog-chip" id="progChip">
+          <div class="prog-fill" id="progFill"></div>
+          <span class="prog-text" id="progLabel">0 / 9</span>
+        </div>
+        <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" aria-label="Toggle theme">
+          <span class="theme-icon-wrap" id="themeIconWrap">
+            <svg class="t-icon sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5.5"/><line x1="12" y1="18.5" x2="12" y2="22"/><line x1="2" y1="12" x2="5.5" y2="12"/><line x1="18.5" y1="12" x2="22" y2="12"/><line x1="4.9" y1="4.9" x2="7.2" y2="7.2"/><line x1="16.8" y1="16.8" x2="19.1" y2="19.1"/><line x1="4.9" y1="19.1" x2="7.2" y2="16.8"/><line x1="16.8" y1="7.2" x2="19.1" y2="4.9"/></svg>
+            <svg class="t-icon moon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          </span>
+          <span class="theme-label" id="themeLabel">Light</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-pill">
+          <span class="pill-dot"></span>
+          <span>Beginner → Industry Ready</span>
+        </div>
+        <h1 class="hero-h1">
+          Python +<br/>
+          <em class="h1-em">Machine</em><br/>
+          Learning
+        </h1>
+        <p class="hero-p">
+          Not another playlist. A structured path — real projects,<br class="d-br"/>
+          free resources, and problems that actually matter.
+        </p>
+        <div class="hero-stats">
+          <div class="hs-item"><span class="hs-val">9</span><span class="hs-lbl">Chapters</span></div>
+          <span class="hs-sep"></span>
+          <div class="hs-item"><span class="hs-val">18+</span><span class="hs-lbl">Projects</span></div>
+          <span class="hs-sep"></span>
+          <div class="hs-item"><span class="hs-val">6–10</span><span class="hs-lbl">Months</span></div>
+        </div>
+        <div class="hero-btns">
+          <button class="btn-primary" onclick="scrollTo('toc')">
+            Explore Roadmap
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M8 2v12M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="btn-outline" onclick="scrollTo('roadmap3d')">View in 3D</button>
+        </div>
+      </div>
+      <div class="hero-vis">
+        <div class="v-ring vr1"></div>
+        <div class="v-ring vr2"></div>
+        <div class="v-ring vr3"></div>
+        <div class="v-core">ML</div>
+        <span class="v-node vn1">Python</span>
+        <span class="v-node vn2">Math</span>
+        <span class="v-node vn3">Deploy</span>
+        <span class="v-node vn4">LLMs</span>
+        <span class="v-node vn5">Data</span>
+        <span class="v-node vn6">NLP</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-wrap" id="toc">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-eyebrow">Navigation</p>
+        <h2 class="sec-title">Table of Contents</h2>
+        <p class="sec-sub">Click any row to jump to that chapter — or check it off as you complete it.</p>
+      </div>
+      <div class="toc-grid" id="tocGrid"></div>
+    </div>
+  </section>
+
+  <section class="sec-wrap sec-alt" id="roadmap3d">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-eyebrow">Interactive View</p>
+        <h2 class="sec-title">3D Roadmap Tree</h2>
+        <p class="sec-sub">Drag to rotate · Scroll to zoom · Click any node to jump to that chapter</p>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="roadmapCanvas"></canvas>
+        <div class="canvas-hint">
+          <span class="hint-pill">drag</span> rotate &nbsp;·&nbsp;
+          <span class="hint-pill">scroll</span> zoom &nbsp;·&nbsp;
+          <span class="hint-pill">click</span> go to chapter
+        </div>
+      </div>
+      <div class="tree-legend" id="treeLegend">
+        <span class="tl-item"><span class="tl-dot" style="background:#7C6FF7"></span>Foundation</span>
+        <span class="tl-item"><span class="tl-dot" style="background:#2CC98B"></span>Data</span>
+        <span class="tl-item"><span class="tl-dot" style="background:#F06A3A"></span>ML Core</span>
+        <span class="tl-item"><span class="tl-dot" style="background:#3A9EF0"></span>Deep Learning</span>
+        <span class="tl-item"><span class="tl-dot" style="background:#E8B84B"></span>AI Frontier</span>
+        <span class="tl-item"><span class="tl-dot" style="background:#E85D5D"></span>Deploy</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-wrap" id="chapters">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-eyebrow">Full Curriculum</p>
+        <h2 class="sec-title">All Chapters</h2>
+        <p class="sec-sub">Every chapter has topics, real-world projects, and the best free resources.</p>
+      </div>
+      <div id="chaptersContainer"></div>
+    </div>
+  </section>
+
+  <section class="sec-wrap sec-alt">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-eyebrow">Realistic Estimate</p>
+        <h2 class="sec-title">How long will it take?</h2>
+      </div>
+      <div class="tl-grid">
+        <div class="tl-card">
+          <div class="tl-hrs">2–3 hrs / day</div>
+          <div class="tl-dur">9–10 months</div>
+          <div class="tl-note">Consistent evening study</div>
+        </div>
+        <div class="tl-card tl-feat">
+          <div class="tl-badge">Recommended</div>
+          <div class="tl-hrs">4–5 hrs / day</div>
+          <div class="tl-dur">6–7 months</div>
+          <div class="tl-note">Morning + evening sessions</div>
+        </div>
+        <div class="tl-card">
+          <div class="tl-hrs">6–8 hrs / day</div>
+          <div class="tl-dur">4–5 months</div>
+          <div class="tl-note">Full-time immersion</div>
+        </div>
+      </div>
+      <div class="tl-rule">
+        One rule before moving chapters — push at least 2 projects to GitHub with a proper README.
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <div class="brand-mark"><span class="brand-mark-dot"></span></div>
+          <span>ML Roadmap 2025–26</span>
+        </div>
+        <p class="footer-msg">Build things that matter. Solve problems that hurt people. Ship it.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
